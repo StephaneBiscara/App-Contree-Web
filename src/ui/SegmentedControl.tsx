@@ -1,0 +1,2 @@
+import React from 'react'
+type Opt={value:string;label:string};export const SegmentedControl:React.FC<{options:Opt[];value:string;onChange:(v:string)=>void}>=({options,value,onChange})=>(<div className='inline-flex bg-white/5 rounded-2xl p-1 border border-white/10'>{options.map(opt=>(<button key={opt.value} onClick={()=>onChange(opt.value)} className={`px-3 py-1 rounded-xl text-sm ${value===opt.value?'bg-accent text-white':'text-white/80 hover:bg-white/10'}`} aria-pressed={value===opt.value}>{opt.label}</button>))}</div>)

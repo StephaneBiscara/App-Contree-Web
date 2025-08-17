@@ -1,0 +1,1 @@
+export default { content: ['./index.html','./src/**/*.{ts,tsx}'], darkMode:'class', theme:{ extend:{ colors:{ bg:'#0B1020', card:'rgba(17,24,39,0.55)', accent:'#8b5cf6', cyan:'#22d3ee' }, boxShadow:{ glass:'0 10px 30px rgba(0,0,0,0.35)' } } }, plugins:[] };

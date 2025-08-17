@@ -1,0 +1,2 @@
+import React from 'react'
+export const GlassButton:React.FC<React.ButtonHTMLAttributes<HTMLButtonElement>&{variant?:'primary'|'secondary'|'ghost'}>=({children,className='',variant='primary',...rest})=>{const base='focus-ring rounded-2xl px-4 py-3 font-semibold transition transform active:scale-95';const styles=variant==='primary'?'bg-accent/80 hover:bg-accent text-white':variant==='secondary'?'bg-cyan/30 hover:bg-cyan/40 text-white':'bg-white/5 hover:bg-white/10 text-white';return <button className={`${base} ${styles} ${className}`} {...rest}>{children}</button>}

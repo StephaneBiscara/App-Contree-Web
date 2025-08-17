@@ -1,0 +1,2 @@
+import React from 'react'
+export const Icon:React.FC<{name:'undo'|'plus'|'history';className?:string}>=({name,className=''})=>{const map:Record<string,string>={plus:'M12 4v16m8-8H4',undo:'M9 14l-4-4 4-4M5 10h8a6 6 0 110 12h-1',history:'M12 8v5l3 3M12 3a9 9 0 109 9 9 9 0 00-9-9z'};return(<svg className={`w-5 h-5 ${className}`} fill='none' stroke='currentColor' strokeWidth='2' viewBox='0 0 24 24'><path strokeLinecap='round' strokeLinejoin='round' d={map[name]} /></svg>)}

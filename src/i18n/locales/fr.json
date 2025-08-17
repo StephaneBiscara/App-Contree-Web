@@ -1,0 +1,44 @@
+{
+  "title": "Contr\u00e9e",
+  "teams": {
+    "A": "\u00c9quipe A",
+    "B": "\u00c9quipe B"
+  },
+  "actions": {
+    "newRound": "Nouvelle manche",
+    "undo": "Annuler",
+    "history": "Historique",
+    "validate": "Valider",
+    "cancel": "Annuler",
+    "reset": "R\u00e9initialiser la partie"
+  },
+  "home": {
+    "score": "Score",
+    "target": "Cible",
+    "mode": "Mode",
+    "modes": {
+      "faits": "Points faits",
+      "annonces": "Points annonc\u00e9s",
+      "faits+annonces": "Faits + Annonces"
+    }
+  },
+  "round": {
+    "title": "Nouvelle manche",
+    "attacker": "Preneur",
+    "contract": "Contrat",
+    "contre": "\u00c9tat",
+    "belote": "Belote",
+    "beloteNone": "Aucune",
+    "pointsFaits": "Points faits (attaque)",
+    "reussite": "Contrat r\u00e9ussi ?",
+    "contreStates": {
+      "none": "Normal",
+      "contre": "Contr\u00e9e",
+      "surcontre": "Surcontr\u00e9e"
+    },
+    "capot": "capot"
+  },
+  "history": {
+    "title": "Historique"
+  }
+}

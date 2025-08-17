@@ -1,0 +1,3 @@
+import React from 'react';import { motion,AnimatePresence } from 'framer-motion'
+export const Modal:React.FC<{open:boolean,onClose:()=>void,title?:string,children?:React.ReactNode}> = ({open,onClose,title,children}) => (
+<AnimatePresence>{open&&(<motion.div className='fixed inset-0 z-50 flex items-center justify-center p-4' initial={{opacity:0}} animate={{opacity:1}} exit={{opacity:0}} aria-modal role='dialog' aria-label={title||'Modal'}><div className='absolute inset-0 bg-black/50' onClick={onClose}/><motion.div initial={{y:20,opacity:0}} animate={{y:0,opacity:1}} exit={{y:10,opacity:0}} className='glass w-full max-w-lg p-4 md:p-6'>{title&&<h2 className='text-xl font-bold mb-3'>{title}</h2>}{children}</motion.div></motion.div>)}</AnimatePresence>)
