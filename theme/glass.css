@@ -1,0 +1,14 @@
+.glass{
+  backdrop-filter: blur(16px);
+  background: rgba(17,24,39,0.55);
+  border: 1px solid rgba(255,255,255,0.08);
+  box-shadow: 0 4px 24px rgba(0,0,0,0.35);
+  border-radius: 1rem;
+}
+:root{
+  --accent:#8b5cf6;
+  --secondary:#22d3ee;
+}
+@media (prefers-reduced-motion: reduce){
+  *{ animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration:0.001ms !important; }
+}
